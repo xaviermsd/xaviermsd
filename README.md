@@ -33,6 +33,31 @@ Connect the tools you already pay for, so the repetitive work runs on its own.
 
 ## Featured work
 
+### WA Audio Stickers India: WhatsApp stickers that play sound
+
+<a href="https://github.com/xaviermsd/whatsapp-audio-stickers-india"><img src="assets/banner-wa-audio-stickers.png" width="100%" alt="WA Audio Stickers India banner: Stickers that play sound. A free Chrome extension that turns any clip or your voice into a WhatsApp sticker with sound, shown in a test chat with made-up names."></a>
+
+**The funniest reactions have sound. WhatsApp Web had no easy way to send them.**
+
+**Our own product · a free, open-source Chrome extension.** Pick any video, GIF, photo or audio clip, or record your voice, cut the best part and send it from WhatsApp Web as a sticker that plays its sound on every phone. Everything is made in the browser, so nothing is uploaded to us.
+
+- Record your voice or a selfie video right inside WhatsApp Web
+- Cut, speed up, slow down or boomerang, with captions in Hindi, English or Hinglish
+- Auto fit to WhatsApp's 1 MB limits, with a live size meter
+- A saved sticker library with one-click resend and pack export
+- The whole app in Hindi and English, light and dark
+- Only two permissions, no server, guard tests that block any network call
+
+**Stack:** JavaScript · Chrome Manifest V3 · WebCodecs (Opus) · WebAudio · Canvas (WebP) · Node test runner
+
+[Get it free on GitHub](https://github.com/xaviermsd/whatsapp-audio-stickers-india) · [Website and guide](https://xaviermsd.github.io/whatsapp-audio-stickers-india/) · [Download the latest release](https://github.com/xaviermsd/whatsapp-audio-stickers-india/releases/latest)
+
+Screens show a test chat with made-up names. MIT licence, unofficial, not affiliated with WhatsApp or Meta.
+
+**Want a browser extension or tool your customers actually share? We'll build it. [Let's talk.](https://wa.me/919898528376?text=Hi%20Harsh%2C%20I%20saw%20WA%20Audio%20Stickers%20on%20your%20GitHub%20profile%20and%20have%20a%20project%20in%20mind.)**
+
+---
+
 ### LabelzyKit: free toolkit for online sellers
 
 <a href="https://youtu.be/txTRhpg-hgk"><img src="assets/banner-labelzykit.png" width="100%" alt="LabelzyKit banner: Labels, sorted. Free forever. A free toolkit for online sellers with label, PDF and image tools, showing the label cropper with demo labels, each marketplace marked, and a 0 files uploaded privacy tag."></a>
