@@ -50,7 +50,7 @@ Connect the tools you already pay for, so the repetitive work runs on its own.
 
 **Stack:** JavaScript · Chrome Manifest V3 · WebCodecs (Opus) · WebAudio · Canvas (WebP) · Node test runner
 
-<a href="https://youtube.com/shorts/cxH-RmL564A"><img src="assets/video-wa-audio-stickers.jpg" width="100%" alt="Play the WA Audio Stickers India Short on YouTube: make a WhatsApp sticker with sound from a meme clip and send it from WhatsApp Web."></a>
+<a href="https://youtube.com/shorts/cxH-RmL564A"><img src="assets/video-wa-audio-stickers-57s.jpg" width="100%" alt="Play the WA Audio Stickers India Short on YouTube: make a WhatsApp sticker with sound from a meme clip and send it from WhatsApp Web."></a>
 
 [Watch the Short on YouTube (0:57)](https://youtube.com/shorts/cxH-RmL564A)
 
