@@ -35,7 +35,7 @@ Connect the tools you already pay for, so the repetitive work runs on its own.
 
 ### WA Audio Stickers India: WhatsApp stickers that play sound
 
-<a href="https://youtube.com/shorts/xVgfo2w_pRA"><img src="assets/banner-wa-audio-stickers.png" width="100%" alt="WA Audio Stickers India banner: Stickers that play sound. A free Chrome extension that turns any clip or your voice into a WhatsApp sticker with sound, shown in a test chat with made-up names."></a>
+<a href="https://youtube.com/shorts/cxH-RmL564A"><img src="assets/banner-wa-audio-stickers.png" width="100%" alt="WA Audio Stickers India banner: Stickers that play sound. A free Chrome extension that turns any clip or your voice into a WhatsApp sticker with sound, shown in a test chat with made-up names."></a>
 
 **The funniest reactions have sound. WhatsApp Web had no easy way to send them.**
 
@@ -50,9 +50,9 @@ Connect the tools you already pay for, so the repetitive work runs on its own.
 
 **Stack:** JavaScript · Chrome Manifest V3 · WebCodecs (Opus) · WebAudio · Canvas (WebP) · Node test runner
 
-<a href="https://youtube.com/shorts/xVgfo2w_pRA"><img src="assets/video-wa-audio-stickers.jpg" width="100%" alt="Play the WA Audio Stickers India Short on YouTube: make a WhatsApp sticker with sound from a meme clip and send it from WhatsApp Web."></a>
+<a href="https://youtube.com/shorts/cxH-RmL564A"><img src="assets/video-wa-audio-stickers.jpg" width="100%" alt="Play the WA Audio Stickers India Short on YouTube: make a WhatsApp sticker with sound from a meme clip and send it from WhatsApp Web."></a>
 
-[Watch the Short on YouTube (0:59)](https://youtube.com/shorts/xVgfo2w_pRA)
+[Watch the Short on YouTube (0:57)](https://youtube.com/shorts/cxH-RmL564A)
 
 [Get it free on GitHub](https://github.com/xaviermsd/whatsapp-audio-stickers-india) · [Website and guide](https://xaviermsd.github.io/whatsapp-audio-stickers-india/) · [Download the latest release](https://github.com/xaviermsd/whatsapp-audio-stickers-india/releases/latest)
 
