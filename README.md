@@ -6,7 +6,7 @@
   <a href="https://www.worklancio.in"><img src="assets/btn-website.png" height="46" alt="Visit our website, worklancio.in"></a>&nbsp;
   <a href="https://wa.me/919898528376?text=Hi%20Harsh%2C%20I%20saw%20your%20GitHub%20profile%20and%20have%20a%20project%20in%20mind."><img src="assets/btn-whatsapp.png" height="46" alt="Chat on WhatsApp"></a>&nbsp;
   <a href="https://www.worklancio.in/contact"><img src="assets/btn-quote.png" height="46" alt="Get a free quote from Worklancio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/iamharshprajapati/"><img src="assets/btn-linkedin.png" height="46" alt="Connect on LinkedIn"></a>
+  <a href="https://www.linkedin.com/company/worklancio/"><img src="assets/btn-linkedin.png" height="46" alt="Connect on LinkedIn"></a>
 </p>
 
 ## Hi, I'm Harsh, founder of Worklancio
@@ -35,7 +35,7 @@ Connect the tools you already pay for, so the repetitive work runs on its own.
 
 ### WA Audio Stickers India: WhatsApp stickers that play sound
 
-<a href="https://youtube.com/shorts/cxH-RmL564A"><img src="assets/banner-wa-audio-stickers.png" width="100%" alt="WA Audio Stickers India banner: Stickers that play sound. A free Chrome extension that turns any clip or your voice into a WhatsApp sticker with sound, shown in a test chat with made-up names."></a>
+<a href="https://youtube.com/shorts/Yz222Ue5cqc"><img src="assets/banner-wa-audio-stickers.png" width="100%" alt="WA Audio Stickers India banner: Stickers that play sound. A free Chrome extension that turns any clip or your voice into a WhatsApp sticker with sound, shown in a test chat with made-up names."></a>
 
 **The funniest reactions have sound. WhatsApp Web had no easy way to send them.**
 
@@ -50,9 +50,9 @@ Connect the tools you already pay for, so the repetitive work runs on its own.
 
 **Stack:** JavaScript · Chrome Manifest V3 · WebCodecs (Opus) · WebAudio · Canvas (WebP) · Node test runner
 
-<a href="https://youtube.com/shorts/cxH-RmL564A"><img src="assets/video-wa-audio-stickers-57s.jpg" width="100%" alt="Play the WA Audio Stickers India Short on YouTube: make a WhatsApp sticker with sound from a meme clip and send it from WhatsApp Web."></a>
+<a href="https://youtube.com/shorts/Yz222Ue5cqc"><img src="assets/video-wa-audio-stickers-57s.jpg" width="100%" alt="Play the WA Audio Stickers India Short on YouTube: make a WhatsApp sticker with sound from a meme clip and send it from WhatsApp Web."></a>
 
-[Watch the Short on YouTube (0:57)](https://youtube.com/shorts/cxH-RmL564A)
+[Watch the Short on YouTube (0:57)](https://youtube.com/shorts/Yz222Ue5cqc)
 
 [Get it free on GitHub](https://github.com/xaviermsd/whatsapp-audio-stickers-india) · [Website and guide](https://xaviermsd.github.io/whatsapp-audio-stickers-india/) · [Download the latest release](https://github.com/xaviermsd/whatsapp-audio-stickers-india/releases/latest)
 
@@ -64,7 +64,7 @@ Screens show a test chat with made-up names. MIT licence, unofficial, not affili
 
 ### LabelzyKit: free toolkit for online sellers
 
-<a href="https://youtu.be/txTRhpg-hgk"><img src="assets/banner-labelzykit.png" width="100%" alt="LabelzyKit banner: Labels, sorted. Free forever. A free toolkit for online sellers with label, PDF and image tools, showing the label cropper with demo labels, each marketplace marked, and a 0 files uploaded privacy tag."></a>
+<a href="https://youtu.be/g_5wHCCJowM"><img src="assets/banner-labelzykit.png" width="100%" alt="LabelzyKit banner: Labels, sorted. Free forever. A free toolkit for online sellers with label, PDF and image tools, showing the label cropper with demo labels, each marketplace marked, and a 0 files uploaded privacy tag."></a>
 
 **Online sellers crop label PDFs every morning before pickup. It should not need a login, ads or a Pro plan.**
 
@@ -77,9 +77,9 @@ Screens show a test chat with made-up names. MIT licence, unofficial, not affili
 - Keep, drop or reorder tax invoices
 - Free forever: no ads, no login, no limits, works offline once loaded
 
-<a href="https://youtu.be/txTRhpg-hgk"><img src="assets/video-labelzykit.jpg" width="100%" alt="Play the LabelzyKit quick tour on YouTube: drop Flipkart and Meesho label PDFs, every label found and cropped, sorted by SKU, one print file."></a>
+<a href="https://youtu.be/g_5wHCCJowM"><img src="assets/video-labelzykit.jpg" width="100%" alt="Play the LabelzyKit quick tour on YouTube: drop Flipkart and Meesho label PDFs, every label found and cropped, sorted by SKU, one print file."></a>
 
-[Watch the quick tour on YouTube (0:57)](https://youtu.be/txTRhpg-hgk)
+[Watch the quick tour on YouTube (0:57)](https://youtu.be/g_5wHCCJowM)
 
 **Stack:** Astro · React · TypeScript · Tailwind CSS · pdf.js · pdf-lib · Web Workers
 
@@ -93,7 +93,7 @@ Screens show demo labels. The code is private.
 
 ### Worklancio: a work and billing app for freelancers and agencies
 
-<a href="https://youtu.be/1IluZ9-uzC8"><img src="assets/banner-worklancio.png" width="100%" alt="Worklancio banner: Know what every client still owes. The Worklancio dashboard with a client portal tag 'Payment due since 49 days' and a part payment of CA$335 of CA$600 settled, using demo data."></a>
+<a href="https://youtu.be/34PhvmPGkig"><img src="assets/banner-worklancio.png" width="100%" alt="Worklancio banner: Know what every client still owes. The Worklancio dashboard with a client portal tag 'Payment due since 49 days' and a part payment of CA$335 of CA$600 settled, using demo data."></a>
 
 **Your client shouldn't have to email you to ask what they owe.**
 
@@ -112,9 +112,9 @@ Screens show demo labels. The code is private.
 
 **Stack:** Next.js · React · TypeScript · PostgreSQL · Row Level Security
 
-<a href="https://youtu.be/1IluZ9-uzC8"><img src="assets/video-worklancio.jpg" width="100%" alt="Play the Worklancio product tour on YouTube: time tracking and invoicing for freelancers, with demo data."></a>
+<a href="https://youtu.be/34PhvmPGkig"><img src="assets/video-worklancio.jpg" width="100%" alt="Play the Worklancio product tour on YouTube: time tracking and invoicing for freelancers, with demo data."></a>
 
-[Watch the full product tour on YouTube (3:36)](https://youtu.be/1IluZ9-uzC8)
+[Watch the full product tour on YouTube (3:36)](https://youtu.be/34PhvmPGkig)
 
 Screens show demo data.
 
@@ -126,7 +126,7 @@ Screens show demo data.
 
 ### Projectly: time and project portal for a creative studio
 
-<a href="https://youtu.be/Xc8GPErRKlM"><img src="assets/banner-projectly.png" width="100%" alt="Projectly case study banner: Every hour, accounted for. A time and project portal built by Harsh Prajapati for a creative studio, with the dashboard, a live timer and a client report ready to send, using demo data."></a>
+<a href="https://youtu.be/n-T6xX_5F4E"><img src="assets/banner-projectly.png" width="100%" alt="Projectly case study banner: Every hour, accounted for. A time and project portal built by Harsh Prajapati for a creative studio, with the dashboard, a live timer and a client report ready to send, using demo data."></a>
 
 **Your team sells time. When hours live in notebooks and chat threads, some of them never reach an invoice.**
 
@@ -144,9 +144,9 @@ Screens show demo data.
 
 **Stack:** JavaScript · PostgreSQL · Row Level Security
 
-<a href="https://youtu.be/Xc8GPErRKlM"><img src="assets/video-projectly.jpg" width="100%" alt="Play the Projectly walkthrough video on YouTube: a time tracking CRM for a creative studio, with demo data."></a>
+<a href="https://youtu.be/n-T6xX_5F4E"><img src="assets/video-projectly.jpg" width="100%" alt="Play the Projectly walkthrough video on YouTube: a time tracking CRM for a creative studio, with demo data."></a>
 
-[Watch the full walkthrough on YouTube (3:35)](https://youtu.be/Xc8GPErRKlM)
+[Watch the full walkthrough on YouTube (3:35)](https://youtu.be/n-T6xX_5F4E)
 
 Screens show demo data. The code and live system are private.
 
@@ -158,7 +158,7 @@ Screens show demo data. The code and live system are private.
 
 ### UCS CRM: operations CRM for UCS Projects
 
-<a href="https://youtu.be/G6QfV2QkRIs"><img src="assets/banner-ucs-crm.png" width="100%" alt="UCS CRM case study banner: Run every site from one screen. An operations CRM built by Harsh Prajapati for UCS Projects, a construction and interiors firm, with the dashboard in demo data."></a>
+<a href="https://youtu.be/ZbrDn5EXNv0"><img src="assets/banner-ucs-crm.png" width="100%" alt="UCS CRM case study banner: Run every site from one screen. An operations CRM built by Harsh Prajapati for UCS Projects, a construction and interiors firm, with the dashboard in demo data."></a>
 
 **Case study · client project for [UCS Projects](https://ucsprojects.in/) ([@ucsprojects](https://www.instagram.com/ucsprojects)), a construction and interiors firm. Client: Mehul Sharma.** One system that follows every project from the first quotation to the final handover, so the office and the site team work from the same data.
 
@@ -174,9 +174,9 @@ Screens show demo data. The code and live system are private.
 
 **Stack:** Next.js · React · Node.js · TypeScript · Tailwind CSS · PostgreSQL
 
-<a href="https://youtu.be/G6QfV2QkRIs"><img src="assets/video-ucs-crm.jpg" width="100%" alt="Play the UCS CRM walkthrough video on YouTube: Custom CRM for construction and interiors, with demo data."></a>
+<a href="https://youtu.be/ZbrDn5EXNv0"><img src="assets/video-ucs-crm.jpg" width="100%" alt="Play the UCS CRM walkthrough video on YouTube: Custom CRM for construction and interiors, with demo data."></a>
 
-[Watch the full walkthrough on YouTube (2:43)](https://youtu.be/G6QfV2QkRIs)
+[Watch the full walkthrough on YouTube (2:43)](https://youtu.be/ZbrDn5EXNv0)
 
 Screens show demo data. The code and live system are private.
 
@@ -192,9 +192,9 @@ Screens show demo data. The code and live system are private.
 
 Video, audio and captions in one browser editor. A multi-track timeline, noise reduction and music, word-by-word captions in 34 languages, and MP4 export up to 4K. Your video never leaves your device. Currently in invite-only beta.
 
-<a href="https://www.youtube.com/watch?v=m36a8vHzkaY"><img src="assets/video-capmitra.jpg" width="100%" alt="Play the CapMitra Edit tutorial video on YouTube: video, audio and captions in one browser editor."></a>
+<a href="https://www.youtube.com/watch?v=bRmYg18UJM0"><img src="assets/video-capmitra.jpg" width="100%" alt="Play the CapMitra Edit tutorial video on YouTube: video, audio and captions in one browser editor."></a>
 
-[Watch the full tutorial on YouTube (3:39)](https://www.youtube.com/watch?v=m36a8vHzkaY)
+[Watch the full tutorial on YouTube (3:39)](https://www.youtube.com/watch?v=bRmYg18UJM0)
 
 [Case study](https://www.worklancio.in/work/capmitra) · [Live app](https://capmitra-app.vercel.app) · [Code](https://github.com/xaviermsd/capmitra-app)
 
@@ -218,9 +218,9 @@ An unofficial fan project, not affiliated with Amkette or EvoFox.
 
 Build ACF field groups from JSON. Copy a prompt with your real field names, paste the reply back, see the exact diff and apply. Every change can be rolled back. Free on WordPress.org.
 
-<a href="https://youtu.be/FjoeySz05xw"><img src="assets/video-fieldpilot.jpg" width="100%" alt="Play the FieldPilot for ACF tutorial video on YouTube: build ACF field groups from JSON, preview the diff, apply and undo."></a>
+<a href="https://youtu.be/0m4nQkuMR50"><img src="assets/video-fieldpilot.jpg" width="100%" alt="Play the FieldPilot for ACF tutorial video on YouTube: build ACF field groups from JSON, preview the diff, apply and undo."></a>
 
-[Watch the full tutorial on YouTube (3:42)](https://youtu.be/FjoeySz05xw)
+[Watch the full tutorial on YouTube (3:42)](https://youtu.be/0m4nQkuMR50)
 
 [Case study](https://www.worklancio.in/work/fieldpilot) · [WordPress.org](https://wordpress.org/plugins/fieldpilot-for-acf/) · [Code](https://github.com/xaviermsd/fieldpilot-for-acf)
 
@@ -232,9 +232,9 @@ Build ACF field groups from JSON. Copy a prompt with your real field names, past
 
 Build big WordPress menus without dragging. Add items under any parent, paste a whole list at once, and back up, restore, import and export menus with a preview first. Free on WordPress.org.
 
-<a href="https://www.youtube.com/watch?v=SljKJXaSWe8"><img src="assets/video-menunest.jpg" width="100%" alt="Play the MenuNest tutorial video on YouTube: build WordPress menus without dragging, with bulk add, search and backups."></a>
+<a href="https://www.youtube.com/watch?v=lIA40Tlp61I"><img src="assets/video-menunest.jpg" width="100%" alt="Play the MenuNest tutorial video on YouTube: build WordPress menus without dragging, with bulk add, search and backups."></a>
 
-[Watch the full tutorial on YouTube (3:50)](https://www.youtube.com/watch?v=SljKJXaSWe8)
+[Watch the full tutorial on YouTube (3:50)](https://www.youtube.com/watch?v=lIA40Tlp61I)
 
 [Case study](https://www.worklancio.in/work/menunest) · [WordPress.org](https://wordpress.org/plugins/menunest-smart-menu-manager/) · [Code](https://github.com/xaviermsd/menunest-smart-menu-manager)
 
@@ -246,9 +246,9 @@ Build big WordPress menus without dragging. Add items under any parent, paste a 
 
 BoxMetric is a free moving volume calculator for moving, removal and storage companies. Customers list their items room by room in cubic feet or cubic metres, see the truck, container and storage unit size they need, and send a ready-to-price quote that lands in a built-in leads screen. Free on WordPress.org.
 
-<a href="https://youtu.be/NWQb5rNFaXc"><img src="assets/video-msvcalc.jpg" width="100%" alt="Play the BoxMetric guide video on YouTube: room by room moving volume, the van that fits, quote requests and leads."></a>
+<a href="https://youtu.be/dkLgPKgMr0U"><img src="assets/video-msvcalc.jpg" width="100%" alt="Play the BoxMetric guide video on YouTube: room by room moving volume, the van that fits, quote requests and leads."></a>
 
-[Watch the full guide on YouTube (4:33)](https://youtu.be/NWQb5rNFaXc)
+[Watch the full guide on YouTube (4:33)](https://youtu.be/dkLgPKgMr0U)
 
 [Case study](https://www.worklancio.in/work/volume-calculator) · [WordPress.org](https://wordpress.org/plugins/boxmetric-moving-storage-volume-calculator/) · [Code](https://github.com/xaviermsd/boxmetric-moving-storage-volume-calculator)
 
@@ -300,12 +300,12 @@ We're open to one-off builds and long-term work. Send a short note about what yo
   <a href="https://www.worklancio.in"><img src="assets/btn-website.png" height="46" alt="Visit our website, worklancio.in"></a>&nbsp;
   <a href="https://wa.me/919898528376?text=Hi%20Harsh%2C%20I%20saw%20your%20GitHub%20profile%20and%20have%20a%20project%20in%20mind."><img src="assets/btn-whatsapp.png" height="46" alt="Chat on WhatsApp"></a>&nbsp;
   <a href="https://www.worklancio.in/contact"><img src="assets/btn-quote.png" height="46" alt="Get a free quote from Worklancio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/iamharshprajapati/"><img src="assets/btn-linkedin.png" height="46" alt="Connect on LinkedIn"></a>
+  <a href="https://www.linkedin.com/company/worklancio/"><img src="assets/btn-linkedin.png" height="46" alt="Connect on LinkedIn"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.instagram.com/harshprajapatiofficial/"><img src="assets/btn-instagram.png" height="46" alt="Follow on Instagram"></a>&nbsp;
-  <a href="https://www.youtube.com/@harshprajapatiofficial"><img src="assets/btn-youtube.png" height="46" alt="Watch on YouTube"></a>&nbsp;
+  <a href="https://www.instagram.com/worklancio.in"><img src="assets/btn-instagram.png" height="46" alt="Follow on Instagram"></a>&nbsp;
+  <a href="https://www.youtube.com/@worklancio"><img src="assets/btn-youtube.png" height="46" alt="Watch on YouTube"></a>&nbsp;
   <a href="https://profiles.wordpress.org/xaviermsd/"><img src="assets/btn-wordpress.png" height="46" alt="WordPress.org profile"></a>&nbsp;
   <a href="https://github.com/xaviermsd"><img src="assets/btn-github.png" height="46" alt="Follow on GitHub"></a>
 </p>
