@@ -93,7 +93,7 @@ Screens show demo labels. The code is private.
 
 ### Worklancio: a work and billing app for freelancers and agencies
 
-<a href="https://youtu.be/34PhvmPGkig"><img src="assets/banner-worklancio.png" width="100%" alt="Worklancio banner: Know what every client still owes. The Worklancio dashboard with a client portal tag 'Payment due since 49 days' and a part payment of CA$335 of CA$600 settled, using demo data."></a>
+<a href="https://youtu.be/S31-ogNNnms"><img src="assets/banner-worklancio.png" width="100%" alt="Worklancio banner: Know what every client still owes. The Worklancio dashboard with a client portal tag 'Payment due since 49 days' and a part payment of CA$335 of CA$600 settled, using demo data."></a>
 
 **Your client shouldn't have to email you to ask what they owe.**
 
@@ -112,9 +112,9 @@ Screens show demo labels. The code is private.
 
 **Stack:** Next.js · React · TypeScript · PostgreSQL · Row Level Security
 
-<a href="https://youtu.be/34PhvmPGkig"><img src="assets/video-worklancio.jpg" width="100%" alt="Play the Worklancio product tour on YouTube: time tracking and invoicing for freelancers, with demo data."></a>
+<a href="https://youtu.be/S31-ogNNnms"><img src="assets/video-worklancio-showcase.jpg" width="100%" alt="Play the Worklancio video on YouTube: quotes, time, invoices and a client portal in one place, with demo data."></a>
 
-[Watch the full product tour on YouTube (3:36)](https://youtu.be/34PhvmPGkig)
+[Watch the video on YouTube (1:44)](https://youtu.be/S31-ogNNnms)
 
 Screens show demo data.
 
