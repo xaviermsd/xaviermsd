@@ -35,7 +35,7 @@ Connect the tools you already pay for, so the repetitive work runs on its own.
 
 ### WA Audio Stickers India: WhatsApp stickers that play sound
 
-<a href="https://youtube.com/shorts/Yz222Ue5cqc"><img src="assets/banner-wa-audio-stickers.png" width="100%" alt="WA Audio Stickers India banner: Stickers that play sound. A free Chrome extension that turns any clip or your voice into a WhatsApp sticker with sound, shown in a test chat with made-up names."></a>
+<a href="https://youtube.com/shorts/qJHoQGCKQVM"><img src="assets/banner-wa-audio-stickers.png" width="100%" alt="WA Audio Stickers India banner: Stickers that play sound. A free Chrome extension that turns any clip or your voice into a WhatsApp sticker with sound, shown in a test chat with made-up names."></a>
 
 **The funniest reactions have sound. WhatsApp Web had no easy way to send them.**
 
@@ -50,9 +50,9 @@ Connect the tools you already pay for, so the repetitive work runs on its own.
 
 **Stack:** JavaScript · Chrome Manifest V3 · WebCodecs (Opus) · WebAudio · Canvas (WebP) · Node test runner
 
-<a href="https://youtube.com/shorts/Yz222Ue5cqc"><img src="assets/video-wa-audio-stickers-57s.jpg" width="100%" alt="Play the WA Audio Stickers India Short on YouTube: make a WhatsApp sticker with sound from a meme clip and send it from WhatsApp Web."></a>
+<a href="https://youtube.com/shorts/qJHoQGCKQVM"><img src="assets/video-wa-audio-stickers-showcase.jpg" width="100%" alt="Play the WA Audio Stickers India Short on YouTube: tap the sticker and it talks. A free browser extension for WhatsApp Web in Chrome, Edge and Brave."></a>
 
-[Watch the Short on YouTube (0:57)](https://youtube.com/shorts/Yz222Ue5cqc)
+[Watch the Short on YouTube (0:59)](https://youtube.com/shorts/qJHoQGCKQVM)
 
 [Get it free on GitHub](https://github.com/xaviermsd/whatsapp-audio-stickers-india) · [Website and guide](https://xaviermsd.github.io/whatsapp-audio-stickers-india/) · [Download the latest release](https://github.com/xaviermsd/whatsapp-audio-stickers-india/releases/latest)
 
@@ -64,7 +64,7 @@ Screens show a test chat with made-up names. MIT licence, unofficial, not affili
 
 ### LabelzyKit: free toolkit for online sellers
 
-<a href="https://youtu.be/g_5wHCCJowM"><img src="assets/banner-labelzykit.png" width="100%" alt="LabelzyKit banner: Labels, sorted. Free forever. A free toolkit for online sellers with label, PDF and image tools, showing the label cropper with demo labels, each marketplace marked, and a 0 files uploaded privacy tag."></a>
+<a href="https://youtu.be/viW7uDofLyM"><img src="assets/banner-labelzykit.png" width="100%" alt="LabelzyKit banner: Labels, sorted. Free forever. A free toolkit for online sellers with label, PDF and image tools, showing the label cropper with demo labels, each marketplace marked, and a 0 files uploaded privacy tag."></a>
 
 **Online sellers crop label PDFs every morning before pickup. It should not need a login, ads or a Pro plan.**
 
@@ -77,9 +77,9 @@ Screens show a test chat with made-up names. MIT licence, unofficial, not affili
 - Keep, drop or reorder tax invoices
 - Free forever: no ads, no login, no limits, works offline once loaded
 
-<a href="https://youtu.be/g_5wHCCJowM"><img src="assets/video-labelzykit.jpg" width="100%" alt="Play the LabelzyKit quick tour on YouTube: drop Flipkart and Meesho label PDFs, every label found and cropped, sorted by SKU, one print file."></a>
+<a href="https://youtu.be/viW7uDofLyM"><img src="assets/video-labelzykit-showcase.jpg" width="100%" alt="Play the LabelzyKit video on YouTube: drop Flipkart, Meesho and Amazon label PDFs in together and get one clean file to print."></a>
 
-[Watch the quick tour on YouTube (0:57)](https://youtu.be/g_5wHCCJowM)
+[Watch the video on YouTube (1:28)](https://youtu.be/viW7uDofLyM)
 
 **Stack:** Astro · React · TypeScript · Tailwind CSS · pdf.js · pdf-lib · Web Workers
 
@@ -126,7 +126,7 @@ Screens show demo data.
 
 ### Projectly: time and project portal for a creative studio
 
-<a href="https://youtu.be/n-T6xX_5F4E"><img src="assets/banner-projectly.png" width="100%" alt="Projectly case study banner: Every hour, accounted for. A time and project portal built by Harsh Prajapati for a creative studio, with the dashboard, a live timer and a client report ready to send, using demo data."></a>
+<a href="https://youtu.be/RwKPzkVu5CI"><img src="assets/banner-projectly.png" width="100%" alt="Projectly case study banner: Every hour, accounted for. A time and project portal built by Harsh Prajapati for a creative studio, with the dashboard, a live timer and a client report ready to send, using demo data."></a>
 
 **Your team sells time. When hours live in notebooks and chat threads, some of them never reach an invoice.**
 
@@ -144,9 +144,9 @@ Screens show demo data.
 
 **Stack:** JavaScript · PostgreSQL · Row Level Security
 
-<a href="https://youtu.be/n-T6xX_5F4E"><img src="assets/video-projectly.jpg" width="100%" alt="Play the Projectly walkthrough video on YouTube: a time tracking CRM for a creative studio, with demo data."></a>
+<a href="https://youtu.be/RwKPzkVu5CI"><img src="assets/video-projectly-showcase.jpg" width="100%" alt="Play the Projectly video on YouTube: every hour from the timer to the client report, with demo data."></a>
 
-[Watch the full walkthrough on YouTube (3:35)](https://youtu.be/n-T6xX_5F4E)
+[Watch the video on YouTube (1:18)](https://youtu.be/RwKPzkVu5CI)
 
 Screens show demo data. The code and live system are private.
 
@@ -206,6 +206,10 @@ Video, audio and captions in one browser editor. A multi-track timeline, noise r
 
 Set up the EvoFox Ronin wireless keyboard right in the browser over WebHID. All 21 RGB effects with a live preview, per-key colour, key remapping and profiles, with nothing to install.
 
+<a href="https://youtu.be/LLeXPEFcxUQ"><img src="assets/video-evofox-ronin-showcase.jpg" width="100%" alt="Play the EvoFox Ronin Configurator video on YouTube: lights, colours and keys set up from a browser tab in Chrome, Edge, Brave or Opera."></a>
+
+[Watch the video on YouTube (1:29)](https://youtu.be/LLeXPEFcxUQ)
+
 An unofficial fan project, not affiliated with Amkette or EvoFox.
 
 [Case study](https://www.worklancio.in/work/evofox-ronin) · [Live app](https://ronin.xaviermsd.workers.dev) · [Code](https://github.com/xaviermsd/evofox-ronin-configurator)
@@ -218,9 +222,9 @@ An unofficial fan project, not affiliated with Amkette or EvoFox.
 
 Build ACF field groups from JSON. Copy a prompt with your real field names, paste the reply back, see the exact diff and apply. Every change can be rolled back. Free on WordPress.org.
 
-<a href="https://youtu.be/0m4nQkuMR50"><img src="assets/video-fieldpilot.jpg" width="100%" alt="Play the FieldPilot for ACF tutorial video on YouTube: build ACF field groups from JSON, preview the diff, apply and undo."></a>
+<a href="https://youtu.be/tjdkqeMYfME"><img src="assets/video-fieldpilot-showcase.jpg" width="100%" alt="Play the FieldPilot video on YouTube: build ACF fields from JSON, see every change first and undo it with one click."></a>
 
-[Watch the full tutorial on YouTube (3:42)](https://youtu.be/0m4nQkuMR50)
+[Watch the video on YouTube (1:28)](https://youtu.be/tjdkqeMYfME)
 
 [Case study](https://www.worklancio.in/work/fieldpilot) · [WordPress.org](https://wordpress.org/plugins/fieldpilot-for-acf/) · [Code](https://github.com/xaviermsd/fieldpilot-for-acf)
 
@@ -232,9 +236,9 @@ Build ACF field groups from JSON. Copy a prompt with your real field names, past
 
 Build big WordPress menus without dragging. Add items under any parent, paste a whole list at once, and back up, restore, import and export menus with a preview first. Free on WordPress.org.
 
-<a href="https://www.youtube.com/watch?v=lIA40Tlp61I"><img src="assets/video-menunest.jpg" width="100%" alt="Play the MenuNest tutorial video on YouTube: build WordPress menus without dragging, with bulk add, search and backups."></a>
+<a href="https://youtu.be/PJgqesYkrjc"><img src="assets/video-menunest-showcase.jpg" width="100%" alt="Play the MenuNest video on YouTube: build WordPress menus without dragging, with bulk add, search and backups."></a>
 
-[Watch the full tutorial on YouTube (3:50)](https://www.youtube.com/watch?v=lIA40Tlp61I)
+[Watch the video on YouTube (1:37)](https://youtu.be/PJgqesYkrjc)
 
 [Case study](https://www.worklancio.in/work/menunest) · [WordPress.org](https://wordpress.org/plugins/menunest-smart-menu-manager/) · [Code](https://github.com/xaviermsd/menunest-smart-menu-manager)
 
@@ -246,9 +250,9 @@ Build big WordPress menus without dragging. Add items under any parent, paste a 
 
 BoxMetric is a free moving volume calculator for moving, removal and storage companies. Customers list their items room by room in cubic feet or cubic metres, see the truck, container and storage unit size they need, and send a ready-to-price quote that lands in a built-in leads screen. Free on WordPress.org.
 
-<a href="https://youtu.be/dkLgPKgMr0U"><img src="assets/video-msvcalc.jpg" width="100%" alt="Play the BoxMetric guide video on YouTube: room by room moving volume, the van that fits, quote requests and leads."></a>
+<a href="https://youtu.be/dOiRo6tJWwI"><img src="assets/video-boxmetric-showcase.jpg" width="100%" alt="Play the BoxMetric video on YouTube: room by room moving volume, the van that fits, quote requests and leads."></a>
 
-[Watch the full guide on YouTube (4:33)](https://youtu.be/dkLgPKgMr0U)
+[Watch the video on YouTube (1:44)](https://youtu.be/dOiRo6tJWwI)
 
 [Case study](https://www.worklancio.in/work/volume-calculator) · [WordPress.org](https://wordpress.org/plugins/boxmetric-moving-storage-volume-calculator/) · [Code](https://github.com/xaviermsd/boxmetric-moving-storage-volume-calculator)
 
