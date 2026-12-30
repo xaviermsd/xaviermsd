@@ -35,7 +35,7 @@ Connect the tools you already pay for, so the repetitive work runs on its own.
 
 ### WA Audio Stickers India: WhatsApp stickers that play sound
 
-<a href="https://youtube.com/shorts/qJHoQGCKQVM"><img src="assets/banner-wa-audio-stickers.png" width="100%" alt="WA Audio Stickers India banner: Stickers that play sound. A free Chrome extension that turns any clip or your voice into a WhatsApp sticker with sound, shown in a test chat with made-up names."></a>
+<a href="https://youtube.com/shorts/qJHoQGCKQVM"><img src="assets/banner-wa-audio-stickers.jpg" width="100%" alt="WA Audio Stickers India banner: Stickers with sound. A free Chrome extension for WhatsApp Web that turns any clip, GIF, photo or your voice into a sticker, shown in a test chat with made-up names."></a>
 
 **The funniest reactions have sound. WhatsApp Web had no easy way to send them.**
 
@@ -64,7 +64,7 @@ Screens show a test chat with made-up names. MIT licence, unofficial, not affili
 
 ### LabelzyKit: free toolkit for online sellers
 
-<a href="https://youtu.be/viW7uDofLyM"><img src="assets/banner-labelzykit.png" width="100%" alt="LabelzyKit banner: Labels, sorted. Free forever. A free toolkit for online sellers with label, PDF and image tools, showing the label cropper with demo labels, each marketplace marked, and a 0 files uploaded privacy tag."></a>
+<a href="https://youtu.be/viW7uDofLyM"><img src="assets/banner-labelzykit.jpg" width="100%" alt="LabelzyKit banner: Labels, sorted. Free forever. A shipping label cropper for online sellers with no login, no ads and no upload."></a>
 
 **Online sellers crop label PDFs every morning before pickup. It should not need a login, ads or a Pro plan.**
 
@@ -93,7 +93,7 @@ Screens show demo labels. The code is private.
 
 ### Worklancio: a work and billing app for freelancers and agencies
 
-<a href="https://youtu.be/S31-ogNNnms"><img src="assets/banner-worklancio.png" width="100%" alt="Worklancio banner: Know what every client still owes. The Worklancio dashboard with a client portal tag 'Payment due since 49 days' and a part payment of CA$335 of CA$600 settled, using demo data."></a>
+<a href="https://youtu.be/S31-ogNNnms"><img src="assets/banner-worklancio.jpg" width="100%" alt="Worklancio banner: From the quote to the payment. The Worklancio dashboard with earnings, received and pending amounts and hours, using demo data."></a>
 
 **Your client shouldn't have to email you to ask what they owe.**
 
@@ -126,7 +126,7 @@ Screens show demo data.
 
 ### Projectly: time and project portal for a creative studio
 
-<a href="https://youtu.be/RwKPzkVu5CI"><img src="assets/banner-projectly.png" width="100%" alt="Projectly case study banner: Every hour, accounted for. A time and project portal built by Harsh Prajapati for a creative studio, with the dashboard, a live timer and a client report ready to send, using demo data."></a>
+<a href="https://youtu.be/RwKPzkVu5CI"><img src="assets/banner-projectly.jpg" width="100%" alt="Projectly case study banner: Every hour, accounted for. A time and project portal built for a creative studio, with the dashboard in demo data."></a>
 
 **Your team sells time. When hours live in notebooks and chat threads, some of them never reach an invoice.**
 
@@ -158,7 +158,7 @@ Screens show demo data. The code and live system are private.
 
 ### UCS CRM: operations CRM for UCS Projects
 
-<a href="https://youtu.be/Px5-B_ALrE8"><img src="assets/banner-ucs-crm.png" width="100%" alt="UCS CRM case study banner: Run every site from one screen. An operations CRM built by Harsh Prajapati for UCS Projects, a construction and interiors firm, with the dashboard in demo data."></a>
+<a href="https://youtu.be/Px5-B_ALrE8"><img src="assets/banner-ucs-crm.jpg" width="100%" alt="UCS CRM case study banner: Run every site from one screen. An operations CRM built for UCS Projects, with the projects and sites screen in demo data."></a>
 
 **Case study · client project for [UCS Projects](https://ucsprojects.in/) ([@ucsprojects](https://www.instagram.com/ucsprojects)), a construction and interiors firm. Client: Mehul Sharma.** One system that follows every project from the first quotation to the final handover, so the office and the site team work from the same data.
 
@@ -188,7 +188,7 @@ Screens show demo data. The code and live system are private.
 
 ### CapMitra Edit
 
-<a href="https://capmitra-app.vercel.app"><img src="assets/banner-capmitra.png" width="100%" alt="CapMitra Edit banner: One Reel shouldn't need three apps. A browser editor for video, audio and word-by-word captions in 34 languages."></a>
+<a href="https://capmitra-app.vercel.app"><img src="assets/banner-capmitra.jpg" width="100%" alt="CapMitra Edit banner: One Reel shouldn't need three apps. A browser editor for video, audio and word-by-word captions. Your video never leaves your device."></a>
 
 Video, audio and captions in one browser editor. A multi-track timeline, noise reduction and music, word-by-word captions in 34 languages, and MP4 export up to 4K. Your video never leaves your device. Currently in invite-only beta.
 
@@ -202,7 +202,7 @@ Video, audio and captions in one browser editor. A multi-track timeline, noise r
 
 ### EvoFox Ronin Web Configurator
 
-<a href="https://ronin.xaviermsd.workers.dev"><img src="assets/banner-ronin.png" width="100%" alt="EvoFox Ronin Web Configurator banner: Your keyboard, set up in a browser. 21 RGB effects with a live preview, per-key colour, key remap and profiles."></a>
+<a href="https://ronin.xaviermsd.workers.dev"><img src="assets/banner-ronin.jpg" width="100%" alt="EvoFox Ronin Web Configurator banner: Your keyboard, set up in a browser. RGB effects, per-key colour, key remapping and profiles from a browser tab."></a>
 
 Set up the EvoFox Ronin wireless keyboard right in the browser over WebHID. All 21 RGB effects with a live preview, per-key colour, key remapping and profiles, with nothing to install.
 
@@ -218,7 +218,7 @@ An unofficial fan project, not affiliated with Amkette or EvoFox.
 
 ### FieldPilot: AI &amp; JSON Copilot for ACF
 
-<a href="https://wordpress.org/plugins/fieldpilot-for-acf/"><img src="assets/banner-fieldpilot.png" width="100%" alt="FieldPilot for ACF banner: build ACF field groups from JSON, preview the diff first, apply and undo."></a>
+<a href="https://wordpress.org/plugins/fieldpilot-for-acf/"><img src="assets/banner-fieldpilot.jpg" width="100%" alt="FieldPilot banner: ACF field groups, built from JSON. Paste JSON, see the exact diff before anything is written, then apply. Every change can be rolled back."></a>
 
 Build ACF field groups from JSON. Copy a prompt with your real field names, paste the reply back, see the exact diff and apply. Every change can be rolled back. Free on WordPress.org.
 
@@ -232,7 +232,7 @@ Build ACF field groups from JSON. Copy a prompt with your real field names, past
 
 ### MenuNest: Smart Menu Manager for WordPress
 
-<a href="https://wordpress.org/plugins/menunest-smart-menu-manager/"><img src="assets/banner-menunest.png" width="100%" alt="MenuNest banner: build WordPress menus faster and never lose one again, with bulk add, search, auto backups, import and export."></a>
+<a href="https://wordpress.org/plugins/menunest-smart-menu-manager/"><img src="assets/banner-menunest.jpg" width="100%" alt="MenuNest banner: Build menus faster. Never lose one. Add items under any parent, paste a whole list at once and back up every menu before it changes."></a>
 
 Build big WordPress menus without dragging. Add items under any parent, paste a whole list at once, and back up, restore, import and export menus with a preview first. Free on WordPress.org.
 
@@ -246,7 +246,7 @@ Build big WordPress menus without dragging. Add items under any parent, paste a 
 
 ### BoxMetric: Moving &amp; Storage Volume Calculator for WordPress
 
-<a href="https://wordpress.org/plugins/boxmetric-moving-storage-volume-calculator/"><img src="assets/banner-msvcalc.png" width="100%" alt="BoxMetric banner: Know the volume. Quote the move. A room-by-room moving volume calculator in cubic feet or cubic metres with truck, container and storage unit sizes, free on WordPress.org."></a>
+<a href="https://wordpress.org/plugins/boxmetric-moving-storage-volume-calculator/"><img src="assets/banner-msvcalc.jpg" width="100%" alt="BoxMetric banner: Know the volume. Quote the move. A room-by-room moving volume calculator with the truck and storage size, free on WordPress.org."></a>
 
 BoxMetric is a free moving volume calculator for moving, removal and storage companies. Customers list their items room by room in cubic feet or cubic metres, see the truck, container and storage unit size they need, and send a ready-to-price quote that lands in a built-in leads screen. Free on WordPress.org.
 
@@ -260,7 +260,7 @@ BoxMetric is a free moving volume calculator for moving, removal and storage com
 
 ### SitePatch Hub: agency dashboard for WordPress
 
-<img src="assets/banner-sitepatch-hub.png" width="100%" alt="SitePatch Hub banner: Update every site. Roll back in a click. An agency dashboard for WordPress with the Sites screen in demo data, coming soon to WordPress.org.">
+<img src="assets/banner-sitepatch-hub.jpg" width="100%" alt="SitePatch Hub banner: Update every site. Roll back in a click. One WordPress dashboard for every client site, with the Sites screen in demo data, coming soon to WordPress.org.">
 
 <img src="https://img.shields.io/badge/WordPress.org-Coming%20soon-a78bfa?style=for-the-badge&logo=wordpress&logoColor=a78bfa&labelColor=080808" alt="Coming soon to WordPress.org">
 
@@ -270,7 +270,7 @@ A free, self-hosted dashboard for agencies and freelancers who look after many W
 
 ### SitePatch Connect: client site connector for SitePatch Hub
 
-<img src="assets/banner-sitepatch-connect.png" width="100%" alt="SitePatch Connect banner: Connect once. Care from the Hub. The client site plugin for SitePatch Hub with its maintenance page, coming soon to WordPress.org.">
+<img src="assets/banner-sitepatch-connect.jpg" width="100%" alt="SitePatch Connect banner: Connect once. Care from the Hub. The client site plugin for SitePatch Hub with its maintenance page, coming soon to WordPress.org.">
 
 <img src="https://img.shields.io/badge/WordPress.org-Coming%20soon-34d399?style=for-the-badge&logo=wordpress&logoColor=34d399&labelColor=080808" alt="Coming soon to WordPress.org">
 
