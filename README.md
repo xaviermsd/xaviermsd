@@ -158,7 +158,7 @@ Screens show demo data. The code and live system are private.
 
 ### UCS CRM: operations CRM for UCS Projects
 
-<a href="https://youtu.be/ZbrDn5EXNv0"><img src="assets/banner-ucs-crm.png" width="100%" alt="UCS CRM case study banner: Run every site from one screen. An operations CRM built by Harsh Prajapati for UCS Projects, a construction and interiors firm, with the dashboard in demo data."></a>
+<a href="https://youtu.be/Px5-B_ALrE8"><img src="assets/banner-ucs-crm.png" width="100%" alt="UCS CRM case study banner: Run every site from one screen. An operations CRM built by Harsh Prajapati for UCS Projects, a construction and interiors firm, with the dashboard in demo data."></a>
 
 **Case study · client project for [UCS Projects](https://ucsprojects.in/) ([@ucsprojects](https://www.instagram.com/ucsprojects)), a construction and interiors firm. Client: Mehul Sharma.** One system that follows every project from the first quotation to the final handover, so the office and the site team work from the same data.
 
@@ -174,9 +174,9 @@ Screens show demo data. The code and live system are private.
 
 **Stack:** Next.js · React · Node.js · TypeScript · Tailwind CSS · PostgreSQL
 
-<a href="https://youtu.be/ZbrDn5EXNv0"><img src="assets/video-ucs-crm.jpg" width="100%" alt="Play the UCS CRM walkthrough video on YouTube: Custom CRM for construction and interiors, with demo data."></a>
+<a href="https://youtu.be/Px5-B_ALrE8"><img src="assets/video-ucs-crm-showcase.jpg" width="100%" alt="Play the UCS CRM video on YouTube: construction jobs from the quote to the stage payments, with demo data."></a>
 
-[Watch the full walkthrough on YouTube (2:43)](https://youtu.be/ZbrDn5EXNv0)
+[Watch the video on YouTube (1:34)](https://youtu.be/Px5-B_ALrE8)
 
 Screens show demo data. The code and live system are private.
 
