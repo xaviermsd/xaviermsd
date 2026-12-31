@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/hero.png" width="100%" alt="Harsh Prajapati, founder of Worklancio in Ahmedabad, India. We build the software your business runs on. Custom CRMs, web apps, WordPress and business automation.">
+  <img src="assets/hero.jpg" width="100%" alt="Harsh Prajapati, founder of Worklancio in Ahmedabad, India. We build the software your business runs on. Custom CRMs, web apps, WordPress and business automation.">
 </p>
 
 <p align="center">
-  <a href="https://www.worklancio.in"><img src="assets/btn-website.png" height="46" alt="Visit our website, worklancio.in"></a>&nbsp;
-  <a href="https://wa.me/919898528376?text=Hi%20Harsh%2C%20I%20saw%20your%20GitHub%20profile%20and%20have%20a%20project%20in%20mind."><img src="assets/btn-whatsapp.png" height="46" alt="Chat on WhatsApp"></a>&nbsp;
-  <a href="https://www.worklancio.in/contact"><img src="assets/btn-quote.png" height="46" alt="Get a free quote from Worklancio"></a>&nbsp;
-  <a href="https://www.linkedin.com/company/worklancio/"><img src="assets/btn-linkedin.png" height="46" alt="Connect on LinkedIn"></a>
+  <a href="https://www.worklancio.in"><img src="assets/button-website.png" height="46" alt="Visit our website, worklancio.in"></a>&nbsp;
+  <a href="https://wa.me/919898528376?text=Hi%20Harsh%2C%20I%20saw%20your%20GitHub%20profile%20and%20have%20a%20project%20in%20mind."><img src="assets/button-whatsapp.png" height="46" alt="Chat on WhatsApp"></a>&nbsp;
+  <a href="https://www.worklancio.in/contact"><img src="assets/button-quote.png" height="46" alt="Get a free quote from Worklancio"></a>&nbsp;
+  <a href="https://www.linkedin.com/company/worklancio/"><img src="assets/button-linkedin.png" height="46" alt="Connect on LinkedIn"></a>
 </p>
 
 ## Hi, I'm Harsh, founder of Worklancio
@@ -296,20 +296,20 @@ Also: MySQL, WooCommerce, ACF, Elementor, REST APIs, Git and Shopify.
 
 ## Let's work together
 
-<a href="https://wa.me/919898528376?text=Hi%20Harsh%2C%20I%20saw%20your%20GitHub%20profile%20and%20have%20a%20project%20in%20mind."><img src="assets/cta.png" width="100%" alt="Have a project in mind? Let's build it together. Tell us what slows your team down, and let's fix it."></a>
+<a href="https://wa.me/919898528376?text=Hi%20Harsh%2C%20I%20saw%20your%20GitHub%20profile%20and%20have%20a%20project%20in%20mind."><img src="assets/cta.jpg" width="100%" alt="Have a project in mind? Let's build it together. Tell us what slows your team down, and let's fix it. Chat on WhatsApp."></a>
 
 We're open to one-off builds and long-term work. Send a short note about what you need and we'll come back with questions or a clear next step. You can also see our services and pricing at [worklancio.in](https://www.worklancio.in).
 
 <p align="center">
-  <a href="https://www.worklancio.in"><img src="assets/btn-website.png" height="46" alt="Visit our website, worklancio.in"></a>&nbsp;
-  <a href="https://wa.me/919898528376?text=Hi%20Harsh%2C%20I%20saw%20your%20GitHub%20profile%20and%20have%20a%20project%20in%20mind."><img src="assets/btn-whatsapp.png" height="46" alt="Chat on WhatsApp"></a>&nbsp;
-  <a href="https://www.worklancio.in/contact"><img src="assets/btn-quote.png" height="46" alt="Get a free quote from Worklancio"></a>&nbsp;
-  <a href="https://www.linkedin.com/company/worklancio/"><img src="assets/btn-linkedin.png" height="46" alt="Connect on LinkedIn"></a>
+  <a href="https://www.worklancio.in"><img src="assets/button-website.png" height="46" alt="Visit our website, worklancio.in"></a>&nbsp;
+  <a href="https://wa.me/919898528376?text=Hi%20Harsh%2C%20I%20saw%20your%20GitHub%20profile%20and%20have%20a%20project%20in%20mind."><img src="assets/button-whatsapp.png" height="46" alt="Chat on WhatsApp"></a>&nbsp;
+  <a href="https://www.worklancio.in/contact"><img src="assets/button-quote.png" height="46" alt="Get a free quote from Worklancio"></a>&nbsp;
+  <a href="https://www.linkedin.com/company/worklancio/"><img src="assets/button-linkedin.png" height="46" alt="Connect on LinkedIn"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.instagram.com/worklancio.in"><img src="assets/btn-instagram.png" height="46" alt="Follow on Instagram"></a>&nbsp;
-  <a href="https://www.youtube.com/@worklancio"><img src="assets/btn-youtube.png" height="46" alt="Watch on YouTube"></a>&nbsp;
-  <a href="https://profiles.wordpress.org/xaviermsd/"><img src="assets/btn-wordpress.png" height="46" alt="WordPress.org profile"></a>&nbsp;
-  <a href="https://github.com/xaviermsd"><img src="assets/btn-github.png" height="46" alt="Follow on GitHub"></a>
+  <a href="https://www.instagram.com/worklancio.in"><img src="assets/button-instagram.png" height="46" alt="Follow on Instagram"></a>&nbsp;
+  <a href="https://www.youtube.com/@worklancio"><img src="assets/button-youtube.png" height="46" alt="Watch on YouTube"></a>&nbsp;
+  <a href="https://profiles.wordpress.org/xaviermsd/"><img src="assets/button-wordpress.png" height="46" alt="WordPress.org profile"></a>&nbsp;
+  <a href="https://github.com/xaviermsd"><img src="assets/button-github.png" height="46" alt="Follow on GitHub"></a>
 </p>
