@@ -262,7 +262,7 @@ BoxMetric is a free moving volume calculator for moving, removal and storage com
 
 <img src="assets/banner-sitepatch-hub.jpg" width="100%" alt="SitePatch Hub banner: Update every site. Roll back in a click. One WordPress dashboard for every client site, with the Sites screen in demo data, coming soon to WordPress.org.">
 
-<img src="https://img.shields.io/badge/WordPress.org-Coming%20soon-a78bfa?style=for-the-badge&logo=wordpress&logoColor=a78bfa&labelColor=080808" alt="Coming soon to WordPress.org">
+<img src="https://img.shields.io/badge/WordPress.org-Coming%20soon-0046c7?style=for-the-badge&logo=wordpress&logoColor=ffffff&labelColor=142a5c" alt="Coming soon to WordPress.org">
 
 A free, self-hosted dashboard for agencies and freelancers who look after many WordPress sites. See every client site on one screen, run safe bulk updates with a snapshot first and automatic rollback, send premium plugins to many sites and sign in with one click, all under your own agency brand. Coming soon to WordPress.org.
 
@@ -272,24 +272,24 @@ A free, self-hosted dashboard for agencies and freelancers who look after many W
 
 <img src="assets/banner-sitepatch-connect.jpg" width="100%" alt="SitePatch Connect banner: Connect once. Care from the Hub. The client site plugin for SitePatch Hub with its maintenance page, coming soon to WordPress.org.">
 
-<img src="https://img.shields.io/badge/WordPress.org-Coming%20soon-34d399?style=for-the-badge&logo=wordpress&logoColor=34d399&labelColor=080808" alt="Coming soon to WordPress.org">
+<img src="https://img.shields.io/badge/WordPress.org-Coming%20soon-0046c7?style=for-the-badge&logo=wordpress&logoColor=ffffff&labelColor=142a5c" alt="Coming soon to WordPress.org">
 
 The free plugin that goes on each client site. Once an administrator approves it with a WordPress Application Password, the Hub can run safe updates with rollback, turn on maintenance or coming soon pages, sign in with one click and read the Site Health report. Coming soon to WordPress.org.
 
 ## Tech stack
 
 <p>
-  <img src="https://img.shields.io/badge/Next.js-080808?style=for-the-badge&logo=nextdotjs&logoColor=d6ff36" alt="Next.js">
-  <img src="https://img.shields.io/badge/React-080808?style=for-the-badge&logo=react&logoColor=d6ff36" alt="React">
-  <img src="https://img.shields.io/badge/TypeScript-080808?style=for-the-badge&logo=typescript&logoColor=d6ff36" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Node.js-080808?style=for-the-badge&logo=nodedotjs&logoColor=d6ff36" alt="Node.js">
-  <img src="https://img.shields.io/badge/PHP-080808?style=for-the-badge&logo=php&logoColor=d6ff36" alt="PHP">
-  <img src="https://img.shields.io/badge/WordPress-080808?style=for-the-badge&logo=wordpress&logoColor=d6ff36" alt="WordPress">
-  <img src="https://img.shields.io/badge/Supabase-080808?style=for-the-badge&logo=supabase&logoColor=d6ff36" alt="Supabase">
-  <img src="https://img.shields.io/badge/PostgreSQL-080808?style=for-the-badge&logo=postgresql&logoColor=d6ff36" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Tailwind_CSS-080808?style=for-the-badge&logo=tailwindcss&logoColor=d6ff36" alt="Tailwind CSS">
-  <img src="https://img.shields.io/badge/Vercel-080808?style=for-the-badge&logo=vercel&logoColor=d6ff36" alt="Vercel">
-  <img src="https://img.shields.io/badge/Cloudflare_Workers-080808?style=for-the-badge&logo=cloudflareworkers&logoColor=d6ff36" alt="Cloudflare Workers">
+  <img src="https://img.shields.io/badge/Next.js-142a5c?style=for-the-badge&logo=nextdotjs&logoColor=ffffff" alt="Next.js">
+  <img src="https://img.shields.io/badge/React-142a5c?style=for-the-badge&logo=react&logoColor=ffffff" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-142a5c?style=for-the-badge&logo=typescript&logoColor=ffffff" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-142a5c?style=for-the-badge&logo=nodedotjs&logoColor=ffffff" alt="Node.js">
+  <img src="https://img.shields.io/badge/PHP-142a5c?style=for-the-badge&logo=php&logoColor=ffffff" alt="PHP">
+  <img src="https://img.shields.io/badge/WordPress-142a5c?style=for-the-badge&logo=wordpress&logoColor=ffffff" alt="WordPress">
+  <img src="https://img.shields.io/badge/Supabase-142a5c?style=for-the-badge&logo=supabase&logoColor=ffffff" alt="Supabase">
+  <img src="https://img.shields.io/badge/PostgreSQL-142a5c?style=for-the-badge&logo=postgresql&logoColor=ffffff" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-142a5c?style=for-the-badge&logo=tailwindcss&logoColor=ffffff" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Vercel-142a5c?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Vercel">
+  <img src="https://img.shields.io/badge/Cloudflare_Workers-142a5c?style=for-the-badge&logo=cloudflareworkers&logoColor=ffffff" alt="Cloudflare Workers">
 </p>
 
 Also: MySQL, WooCommerce, ACF, Elementor, REST APIs, Git and Shopify.
