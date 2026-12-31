@@ -222,9 +222,9 @@ An unofficial fan project, not affiliated with Amkette or EvoFox.
 
 Build ACF field groups from JSON. Copy a prompt with your real field names, paste the reply back, see the exact diff and apply. Every change can be rolled back. Free on WordPress.org.
 
-<a href="https://youtu.be/tjdkqeMYfME"><img src="assets/video-fieldpilot-showcase.jpg" width="100%" alt="Play the FieldPilot video on YouTube: build ACF fields from JSON, see every change first and undo it with one click."></a>
+<a href="https://youtu.be/ewdDJODfdgk"><img src="assets/video-fieldpilot-guide.jpg" width="100%" alt="Play the FieldPilot guide on YouTube: add ACF fields all at once with your AI, check every change first and undo it."></a>
 
-[Watch the video on YouTube (1:28)](https://youtu.be/tjdkqeMYfME)
+[Watch the step by step guide on YouTube (2:28)](https://youtu.be/ewdDJODfdgk) · [Short version (1:28)](https://youtu.be/tjdkqeMYfME)
 
 [Case study](https://www.worklancio.in/work/fieldpilot) · [WordPress.org](https://wordpress.org/plugins/fieldpilot-for-acf/) · [Code](https://github.com/xaviermsd/fieldpilot-for-acf)
 
@@ -236,9 +236,9 @@ Build ACF field groups from JSON. Copy a prompt with your real field names, past
 
 Build big WordPress menus without dragging. Add items under any parent, paste a whole list at once, and back up, restore, import and export menus with a preview first. Free on WordPress.org.
 
-<a href="https://youtu.be/PJgqesYkrjc"><img src="assets/video-menunest-showcase.jpg" width="100%" alt="Play the MenuNest video on YouTube: build WordPress menus without dragging, with bulk add, search and backups."></a>
+<a href="https://youtu.be/D2JqV3S6fAA"><img src="assets/video-menunest-guide.jpg" width="100%" alt="Play the MenuNest guide on YouTube: build big WordPress menus without dragging, step by step."></a>
 
-[Watch the video on YouTube (1:37)](https://youtu.be/PJgqesYkrjc)
+[Watch the step by step guide on YouTube (2:30)](https://youtu.be/D2JqV3S6fAA) · [Short version (1:37)](https://youtu.be/PJgqesYkrjc)
 
 [Case study](https://www.worklancio.in/work/menunest) · [WordPress.org](https://wordpress.org/plugins/menunest-smart-menu-manager/) · [Code](https://github.com/xaviermsd/menunest-smart-menu-manager)
 
@@ -250,9 +250,9 @@ Build big WordPress menus without dragging. Add items under any parent, paste a 
 
 BoxMetric is a free moving volume calculator for moving, removal and storage companies. Customers list their items room by room in cubic feet or cubic metres, see the truck, container and storage unit size they need, and send a ready-to-price quote that lands in a built-in leads screen. Free on WordPress.org.
 
-<a href="https://youtu.be/dOiRo6tJWwI"><img src="assets/video-boxmetric-showcase.jpg" width="100%" alt="Play the BoxMetric video on YouTube: room by room moving volume, the van that fits, quote requests and leads."></a>
+<a href="https://youtu.be/v_h_zB8SRl4"><img src="assets/video-boxmetric-guide.jpg" width="100%" alt="Play the BoxMetric guide on YouTube: add a moving calculator to WordPress, from installing it to the first quote request."></a>
 
-[Watch the video on YouTube (1:44)](https://youtu.be/dOiRo6tJWwI)
+[Watch the step by step guide on YouTube (3:18)](https://youtu.be/v_h_zB8SRl4) · [Short version (1:44)](https://youtu.be/dOiRo6tJWwI)
 
 [Case study](https://www.worklancio.in/work/volume-calculator) · [WordPress.org](https://wordpress.org/plugins/boxmetric-moving-storage-volume-calculator/) · [Code](https://github.com/xaviermsd/boxmetric-moving-storage-volume-calculator)
 
